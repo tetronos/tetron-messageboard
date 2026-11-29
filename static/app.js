@@ -17,7 +17,8 @@ function esc(s) {
 // ---- theme (per-viewer convenience) -----------------------------------
 try {
   const saved = localStorage.getItem("tetron-messageboard-theme");
-  if (saved) document.documentElement.setAttribute("data-theme", saved);
+  // Light unless the viewer picked dark with the toggle.
+  document.documentElement.setAttribute("data-theme", saved === "dark" ? "dark" : "light");
 } catch (_) {}
 $("themeToggle").addEventListener("click", () => {
   const cur = getComputedStyle(document.documentElement).colorScheme.includes("dark") ? "dark" : "light";
