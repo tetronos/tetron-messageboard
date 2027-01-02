@@ -6,7 +6,7 @@ rust-version = "1.91"
 license = "MPL-2.0"
 description = "Mesh-hosted message board for a tetron network -- anyone admitted to the mesh can read and post"
 repository = "https://github.com/tetronos/tetron-messageboard"
-authors = ["Dario", "ErikAllanKincaid"]
+authors = ["ErikAllanKincaid"]
 
 [[bin]]
 name = "tetron-messageboard"

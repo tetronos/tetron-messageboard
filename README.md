@@ -129,4 +129,4 @@ no separate build step.
 
 ## License
 
-MPL-2.0. Authors: Dario, ErikAllanKincaid.
+MPL-2.0. Author: ErikAllanKincaid.
